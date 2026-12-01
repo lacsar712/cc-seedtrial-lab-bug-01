@@ -1,0 +1,10 @@
+services:
+  seedtrial:
+    build: .
+    ports:
+      - "12720:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      SEEDTRIAL_DB: /app/data/seedtrial.db
+      SEEDTRIAL_STATIC: /app/frontend

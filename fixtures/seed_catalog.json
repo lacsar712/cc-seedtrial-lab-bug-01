@@ -1,0 +1,20 @@
+{
+  "seasons": [
+    {"code": "SQ-2025A", "crop": "水稻", "region": "长江中游", "year": 2025},
+    {"code": "SQ-2025B", "crop": "玉米", "region": "黄淮海", "year": 2025}
+  ],
+  "varieties": [
+    {"code": "VN-RY-01", "name": "瑞禾一号", "crop": "水稻", "breeder": "江汉种业"},
+    {"code": "VN-RY-02", "name": "瑞禾二号", "crop": "水稻", "breeder": "江汉种业"},
+    {"code": "VN-YM-07", "name": "豫密七号", "crop": "玉米", "breeder": "中原谷物"},
+    {"code": "VN-CK-R", "name": "对照稻CK", "crop": "水稻", "breeder": "国标对照"},
+    {"code": "VN-CK-Y", "name": "对照玉CK", "crop": "玉米", "breeder": "国标对照"}
+  ],
+  "traits": [
+    {"code": "T-PH", "name": "株高", "unit": "cm", "scale": "连续"},
+    {"code": "T-HD", "name": "抽穗日", "unit": "日", "scale": "连续"},
+    {"code": "T-YL", "name": "产量", "unit": "kg/亩", "scale": "连续"},
+    {"code": "T-RS", "name": "抗稻瘟", "unit": "级", "scale": "1-9"},
+    {"code": "T-GL", "name": "籽粒色泽", "unit": "级", "scale": "1-5"}
+  ]
+}

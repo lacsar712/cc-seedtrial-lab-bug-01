@@ -1,0 +1,22 @@
+{
+  "水稻": {
+    "regions": ["长江中游", "华南", "东北"],
+    "core_traits": ["T-PH", "T-HD", "T-YL", "T-RS", "T-GL"],
+    "notes": "注意抽穗期与稻瘟病记载同步"
+  },
+  "玉米": {
+    "regions": ["黄淮海", "东北", "西南"],
+    "core_traits": ["T-PH", "T-HD", "T-YL", "T-GL"],
+    "notes": "对照须同熟期"
+  },
+  "小麦": {
+    "regions": ["黄淮", "长江中下游"],
+    "core_traits": ["T-PH", "T-HD", "T-YL"],
+    "notes": "预留扩展"
+  },
+  "大豆": {
+    "regions": ["东北", "黄淮"],
+    "core_traits": ["T-PH", "T-YL", "T-GL"],
+    "notes": "预留扩展"
+  }
+}
