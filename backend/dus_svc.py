@@ -60,7 +60,7 @@ def upsert_review(body: DusIn, authorization: AuthHeader):
         "pass_flags": {p: score_ok(p, getattr(body, p)) for p in DUS_PILLARS},
         "notes": body.notes,
     }
-    status = "reviewing"
+    # 三柱全达标才进入审查中，否则未通过；封存闸口只认 reviewing + 达标行
     if all(detail["pass_flags"].values()):
         status = "reviewing"
     else:
